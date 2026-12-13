@@ -613,10 +613,10 @@
         @media (max-width: 760px) {
             @media (max-width: 760px) {
         #productGrid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
-    width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2.5rem;
+        width: 100%;
 }
 }
             .nav {
